@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🪨📄✂️ - Jugador 1</title>
+    <link rel="stylesheet" href="styles.css">
+    <link
+        href="data:image/x-icon;base64,AAABAAEAEBAQAAEABAAoAQAAFgAAACgAAAAQAAAAIAAAAAEABAAAAAAAgAAAAAAAAAAAAAAAEAAAAAAAAAD//wAAKysrAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAEREREREREREREREREREREREAAAAAAAAREQEREREREBERAQAAAAAQEREBAAAAABAREQEBEAEQEBERAQEQARAQEREBARABEBAREQEBEAEQEBERAQAAAAAQEREBAAAAABAREQEREREREBERAAAAAAAAEREREREREREREREREREREREAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA"
+        rel="icon" type="image/x-icon">
+</head>
+
+<body>
+    <div class="container">
+        <div id="screen1">
+            <h2>🪨📄✂️</h2>
+            <p class="subtitle">Jugador 1</p>
+            
+            <div class="status">
+                <div class="players-connected" id="players-count">
+                    Conectando...
+                </div>
+            </div>
+
+            <div class="game-section">
+                <h3>Elige tu jugada:</h3>
+                <div class="choice-buttons">
+                    <button class="choice-btn" data-choice="rock">🪨</button>
+                    <button class="choice-btn" data-choice="paper">📄</button>
+                    <button class="choice-btn" data-choice="scissors">✂️</button>
+                </div>
+            </div>
+
+            <div class="status">
+                <h3>Estado del juego</h3>
+                <p id="game-status">Esperando a que se conecte el Jugador 2...</p>
+                <p id="choice-status" class="waiting"></p>
+            </div>
+
+            <div id="result-section" style="display: none;"></div>
+        </div>
+    </div>
+
+    <script src="https://cdn.socket.io/4.8.1/socket.io.min.js"></script>
+    <script src="index.js"></script>
+</body>
+
+</html>
